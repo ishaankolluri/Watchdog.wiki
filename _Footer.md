@@ -1,6 +1,6 @@
-#Class: User
+##User
 
-Responsibilities: 
+#Responsibilities: 
 - first name
 - last name
 - username
@@ -10,7 +10,9 @@ Responsibilities:
 - personal user info
 - secure password info
 - history of when joined
+
 ___
 
-Collaborators:
+
+#Collaborators:
 - position (used to develop user profile and portfolio)
