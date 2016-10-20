@@ -1,6 +1,6 @@
-##User
+#User
 
-#Responsibilities: 
+##Responsibilities: 
 - first name
 - last name
 - username
@@ -14,5 +14,5 @@
 ___
 
 
-#Collaborators:
+##Collaborators:
 - position (used to develop user profile and portfolio)
