@@ -1,16 +1,16 @@
-User# 
+#User
 
-first name
-last name
-username
-email
-password
-date added
+-first name
+-last name
+-username
+-email
+-password
+-date added
 ___
 
-personal user info
-secure password info
-history of when joined 
+-personal user info
+-secure password info
+-history of when joined 
 
 ___
 
