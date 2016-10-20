@@ -51,3 +51,5 @@ ___
 
 ##Collaborators: 
 none
+
+![](https://s21.postimg.org/4mdkd8lpj/class_diagram.jpg)
