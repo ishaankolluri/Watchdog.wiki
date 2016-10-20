@@ -1,8 +1,9 @@
+#CRC Cards
 The following are the three CRC cards for our project (User, Position, Instrument):
 
-#User
+##User
 
-##Responsibilities: 
+###Responsibilities: 
 - first name
 - last name
 - username
@@ -21,9 +22,9 @@ ___
 ___
 
 
-#Position
+##Position
 
-##Responsibilities:
+###Responsibilities:
 - symbol
 - quantity purchased
 - price purchased
@@ -33,7 +34,7 @@ ___
 - associated with an instrument in the db
 ___
 
-## Collaborators:
+### Collaborators:
 - user (one user to many stock positions)
 - instrument (one instrument can have many associated positions)
 
@@ -41,15 +42,20 @@ ___
 ___
 
 
-#Instrument
+##Instrument
 
-##Responsibilities:
+###Responsibilities:
 - symbol ("GOOG")
 - current price
 - last trade datetime
 - cache updated stock prices for search function
 
-##Collaborators: 
+###Collaborators: 
 none
 
+
+___
+
+
+#Class Diagram
 ![](https://s21.postimg.org/4mdkd8lpj/class_diagram.jpg)
