@@ -4,12 +4,6 @@ The following are the three CRC cards for our project (User, Position, Instrumen
 ##User
 
 ###Responsibilities: 
-- first name
-- last name
-- username
-- email
-- password
-- date added
 - personal user info
 - secure password info
 - history of when joined
@@ -25,11 +19,6 @@ ___
 ##Position
 
 ###Responsibilities:
-- symbol
-- quantity purchased
-- price purchased
-- date purchased 
-- user
 - store user purchase info for a specific stock instrument 
 - associated with an instrument in the db
 ___
@@ -45,9 +34,6 @@ ___
 ##Instrument
 
 ###Responsibilities:
-- symbol ("GOOG")
-- current price
-- last trade datetime
 - cache updated stock prices for search function
 
 ###Collaborators: 
