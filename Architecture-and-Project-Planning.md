@@ -1,3 +1,5 @@
+The following are the three CRC cards for our project (User, Position, Instrument):
+
 #User
 
 ##Responsibilities: 
@@ -10,12 +12,13 @@
 - personal user info
 - secure password info
 - history of when joined
-
 ___
-
 
 ##Collaborators:
 - position (used to develop user profile and portfolio)
+
+
+___
 
 
 #Position
