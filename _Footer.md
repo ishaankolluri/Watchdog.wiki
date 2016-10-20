@@ -10,4 +10,5 @@
 - secure password info
 - history of when joined
 ___
+
 - position (used to develop user profile and portfolio)
