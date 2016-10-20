@@ -1,11 +1,11 @@
 #User
 
-1 first name
-2 last name
-3 username
-4 email
-5 password
-6 date added
+- first name
+- last name
+- username
+- email
+- password
+- date added
 ___
 
 -personal user info
