@@ -6,12 +6,9 @@
 - email
 - password
 - date added
+- personal user info
+- secure password info
+- history of when joined
 ___
 
--personal user info
--secure password info
--history of when joined 
-
-___
-
-Position (used to develop user profile and portfolio)
+- position (used to develop user profile and portfolio)
