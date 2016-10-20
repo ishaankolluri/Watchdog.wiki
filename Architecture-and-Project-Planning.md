@@ -36,3 +36,18 @@ ___
 ## Collaborators:
 - user (one user to many stock positions)
 - instrument (one instrument can have many associated positions)
+
+
+___
+
+
+#Instrument
+
+##Responsibilities:
+- symbol ("GOOG")
+- current price
+- last trade datetime
+- cache updated stock prices for search function
+
+##Collaborators: 
+none
