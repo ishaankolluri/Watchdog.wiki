@@ -4,9 +4,10 @@ The following are the three CRC cards for our project (User, Position, Instrumen
 ##User
 
 ###Responsibilities: 
-- personal user info
+- save personal user info
 - secure password info
 - history of when joined
+- edit account info
 
 ###Collaborators:
 - position (used to develop user profile and portfolio)
@@ -18,9 +19,9 @@ ___
 ##Position
 
 ###Responsibilities:
-- store user purchase info for a specific stock instrument 
+- store quantity purchase info for a specific stock instrument 
+- store price purchase info for a specific stock instrument 
 - associated with an instrument in the db
-___
 
 ### Collaborators:
 - user (one user to many stock positions)
@@ -33,7 +34,8 @@ ___
 ##Instrument
 
 ###Responsibilities:
-- cache updated stock prices for search function
+- retrieve specs for company stocks
+- update stock prices for search function
 
 ###Collaborators: 
 none
