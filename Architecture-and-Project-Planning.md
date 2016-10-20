@@ -16,3 +16,20 @@ ___
 
 ##Collaborators:
 - position (used to develop user profile and portfolio)
+
+
+#Position
+
+##Responsibilities:
+- symbol
+- quantity purchased
+- price purchased
+- date purchased 
+- user
+- store user purchase info for a specific stock instrument 
+- associated with an instrument in the db
+___
+
+## Collaborators:
+- user (one user to many stock positions)
+- instrument (one instrument can have many associated positions)
