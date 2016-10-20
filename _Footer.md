@@ -1,5 +1,6 @@
-#User
+#Class: User
 
+Responsibilities: 
 - first name
 - last name
 - username
@@ -11,4 +12,5 @@
 - history of when joined
 ___
 
+Collaborators:
 - position (used to develop user profile and portfolio)
