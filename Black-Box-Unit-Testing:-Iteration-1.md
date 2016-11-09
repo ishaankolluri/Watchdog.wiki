@@ -4,7 +4,7 @@
 In order to execute unit tests in the Django web application framework, the steps are enumerated below:
 * `cd ase_project` - Enter the top-level of the repository.
 * `source ase/bin/activate` - Activate the virtual environment. Run `./update.sh` as needed.
-* `./manage.py test` - This will look for and run tests under the regex `test*.py`. Please see `tests/test_views.py`.
+* `./manage.py test` - This will look for and run tests under the regex `test*.py`. Please see `tests/test_views.py` and `tests/test_models.py`.
 
 ## Equivalence Partitions & Boundary Cases
 ### Form-Related Tests
