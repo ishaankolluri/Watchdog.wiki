@@ -46,4 +46,4 @@ ___
 
 
 #Class Diagram
-![](https://postimg.org/image/iknut3cjh/)
+![](https://s22.postimg.org/8ncu014xt/class_diagram_updated.jpg)
