@@ -14,7 +14,7 @@ At a macro level, certain classes of inputs to the system may vary between numbe
 #### Login and Signup
 The class of tests for signup and login are fairly binary - we use Django's built in authentication protocols(which are tested by the developers of Django themselves) to process user login and signup. Note that restrictions on size of User attributes are currently left up to the built-in Django `User` model. Therefore, our tests for these views(`test_login_view`, `test_signup_view`, and `test_secure_page`) together encompass the ability for the user to see the first two views if not logged in, and test whether the user can see a restricted view when they have not been and have been authenticated.
 #### Market Execution
-The `test_market_execution` test is comprehensive, as it relies on another tested function to identify the symbol that the market buy/sell is being performed on - `getstockdata_views`. Please see testing for that function below.
+The `test_market_execution` test is comprehensive, as it relies on another tested function - `getstockdata_views` to identify the symbol that the market buy/sell is being performed on. Please see testing for that function below.
 
 There were several classes of inputs that market execution could receive.
 * Symbol Queries
