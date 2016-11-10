@@ -28,7 +28,7 @@ Another binary class of user inputs is either `buy` or `sell`. Based on these, t
 ##### Quantities
 These are initially delivered as strings, but we have ultimately converted them to Decimals later. These have several equivalence classes. The number should not be 0 or less, as we have restricted that in the UI, but if it ends up being less than 0, the execution will not process. If the number is between 1 and 500, the behavior differs based on whether the function is `buy` or `sell`.
 
-If the user is placing a market buy, then the test will reflect our decision to fail the market buy, keeping the user's position the same, and redirect. If this is a market sell, then there is no restriction on the equivalence class except the size of the user's portfolio.
+If the user is placing a market buy, then the test will reflect our decision to fail the market buy, keeping the user's position the same, and redirect. If this is a market sell, then there is no restriction on the equivalence class except the size of the user's portfolio. We also test for when the user tries to sell a stock they do not own.
 
 ### Service-Related Tests
 These tests are simpler in the sense that there is no direct user request input. Their cases are mostly data-related or authentication-based.
@@ -42,7 +42,20 @@ This test ensures that if there is a single user, that user appears on the leade
 This interfaces with an external library to receive a JSON object containing stock data. The class of inputs is essentially a single query string representing the symbol of the stock that the user requests information about. The test takes a query string and tests whether the view returns the JSON object with the correct index (`LastTradePrice`) needed to perform market operations.
 ### Model Tests
 #### Instrument
+Instrument has two custom methods, `update_price` and `__str__`. 
+
+`update_price` is tested by providing the model with both a string and a number, and we confirm that the new number has been written to the `current_price` attribute appropriately.
+
+`__str__` is simply a human-readable way to output the information - this test is simple in the sense that it ensures that all attributes of the Instrument model is being displayed in the way it was designed.
 #### Position
+Position has the custom methods `market_buy` and `market_sell` in addition to `__str__`.
+
+The test for `__str__` behaves the same as that of the Instrument model.
+
+The `market_buy` test address two inputs. One is if the input is less than 500 - in that case, it checks that the quantity of the sample position has changed after the `market_buy` method, and that it returns True. If the value is greater than 500, the return value should be False and the value of the position quantity should not have changed.
+
+The `market_sell` method test first checks whether the quantity to be sold exceeds the number owned by the user, and returns False. Additionally, it simply checks that a valid market sell, which is an input less than or equal to the quantity owned in the position, executes to True and is reflected in the updated quantity.
+
 ## Reflection
 Writing and executing tests exposed code smells such as duplication and violations of the MVC architecture, which allowed us to go back and slightly modify our code in a test-after development cycle.
 ### Bugfixes due to Testing
