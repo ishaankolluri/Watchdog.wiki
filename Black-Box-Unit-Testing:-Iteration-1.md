@@ -63,6 +63,14 @@ Our tests initially revealed to us that sometimes we did not convert the user in
 
 Additionally, we noticed that a user could purchase an unlimited amount of a certain stock. In the spirit of preventing simulated market volatility, we have restricted the input to 500, and in our tests, ensured that Django will redirect to `home` without throwing an error.
 ### Issues To Address/Look out For
+After our demo, the following issues were identified - these will be included as part of our next sprint/iteration, and are listed below.
+* If a user tries to create an account with an identical username and password, the HTTP response is 200 OK.
+* The signup view should return 201 on a successful update to the data.
+* The signup API does not adequately report errors to the client.
+* Multiple tabs being opened affect which stocks are being purchased, due to a global value that will be removed.
+* We are redirecting rather than throwing a more pertinent error code on `market_execution` and `logged_in`. 
+* We should return 403 rather than allowing a 500 Internal Server Error to happen if the session is invalid.
+
 #### Django Messaging
 Upon successful write to a model, we use `django.contrib.auth.messages` to send information to the template in the event of a successful or unsuccessful write. Since Django 1.4, unit testing has not been able to adequately handle messaging storage. Testing the `market_execution` view continuously spawned a storage error, so a cache was created to mock out the message itself.
 #### Response Redirects
