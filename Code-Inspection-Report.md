@@ -43,4 +43,4 @@ Files -
 Issues discovered -
 * Django comes with a pre-built functionality of handling cases where a user tries to sign up with an already existing username. At present, Django returns a Response of 200. We need to handle such cases explicitly and return a Response 400.
 * The Signup page allows for password visibility while typing a password. We need to fix this as it’s a potential security vulnerability.
-* When users who do not have an account try to login, we need to notify them about signing up first. This is a mistake that a lot of users make unintentionally.
+* When users not having an account on our application try to login, we need to notify them about signing up first. We realized that this is a mistake that a lot of users make unintentionally.
