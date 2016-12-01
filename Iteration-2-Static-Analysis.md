@@ -8,7 +8,7 @@ Prefix Code Report:
 
 [https://github.com/ishaankolluri/ase_project/blob/master/static_analysis/view_prefix_code_report.txt]
 
-After fixing as many of the low-to-medium hanging fruit, and rerunning pylint with pylint --generated-members=objects to circumvent the compatibility issue when linting Django model object managers, we received an increased score of 9.86/10. The only fix that has not been addressed is a large amount of branching in the market_execution view, which is currently needed to spawn the correct data.
+After fixing as many of the low-to-medium hanging fruit, and rerunning pylint with pylint --generated-members=objects to circumvent the compatibility issue when linting Django model object managers, we received an increased score of 9.86/10. The only fix that has not been addressed is a large amount of branching in the market_execution view, which is currently needed to correctly change records in the database.
 Postfix Code Report:
 
 [https://github.com/ishaankolluri/ase_project/blob/master/static_analysis/view_postfix_code_report.txt]
