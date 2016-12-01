@@ -1,9 +1,9 @@
 #Component 1 - 
-###The module that fetches stock data from the Google finance API and allows users to buy and sell stocks.
+####The module that fetches stock data from the Google finance API and allows users to buy and sell stocks.
 
 
-Readers - Dhruv Shekhawat, Ishaan Kolluri
-Recorders - Michelle Lu, Kevin Ye
+**Readers** - Dhruv Shekhawat, Ishaan Kolluri
+**Recorders** - Michelle Lu, Kevin Ye
 
 
 Files - 
@@ -23,11 +23,11 @@ Initially we did not deem it necessary to test whether a graph is being generate
 
 
 #Component 2 -
-###The module that handles user authentication and security
+####The module that handles user authentication and security
 
 
-Readers - Michelle Lu, Kevin Ye
-Recorders - Dhruv Shekhawat, Ishaan Kolluri
+**Readers** - Michelle Lu, Kevin Ye
+**Recorders** - Dhruv Shekhawat, Ishaan Kolluri
 
 
 Files -
