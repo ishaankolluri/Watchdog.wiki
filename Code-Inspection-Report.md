@@ -4,19 +4,16 @@
 
 **Readers** - Dhruv Shekhawat, Ishaan Kolluri
 
-
 **Recorders** - Michelle Lu, Kevin Ye
 
 
 Files - 
-views.py/getstockdata_views()
 
+views.py/getstockdata_views()
 
 views.py/delete_image()
 
-
 views.py/market_execution()
-
 
 test/test_views.py
 
@@ -36,16 +33,14 @@ Initially we did not deem it necessary to test whether a graph is being generate
 
 **Readers** - Michelle Lu, Kevin Ye
 
-
 **Recorders** - Dhruv Shekhawat, Ishaan Kolluri
 
 
 Files -
+
 views.py/login_req()
 
-
 views.py/logout_req()
-
 
 views.py/signup()
 
