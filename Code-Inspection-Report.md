@@ -3,6 +3,7 @@
 
 
 **Readers** - Dhruv Shekhawat, Ishaan Kolluri
+
 **Recorders** - Michelle Lu, Kevin Ye
 
 
@@ -10,13 +11,13 @@ Files -
 
 * views.py/getstockdata_views()
 * views.py/delete_image()
-*views.py/market_execution()
-*test/test_views.py
+* views.py/market_execution()
+* test/test_views.py
 
 
 Issues discovered -
-*On our backend, we need to validate whether Google Finance API successfully returns valid data for a stock. Some stocks are deprecated due to which the application may crash.
-*Initially we did not deem it necessary to test whether a graph is being generated (and deleted) successfully as we were already testing the function that fetches data for plotting the graph. We assumed that if the data is valid then the graph would be valid as well. But since stock graphs are one of the most important components of our application we must test them to ensure that they do not fail in either create or delete operation. 
+* On our backend, we need to validate whether Google Finance API successfully returns valid data for a stock. Some stocks are deprecated due to which the application may crash.
+* Initially we did not deem it necessary to test whether a graph is being generated (and deleted) successfully as we were already testing the function that fetches data for plotting the graph. We assumed that if the data is valid then the graph would be valid as well. But since stock graphs are one of the most important components of our application we must test them to ensure that they do not fail in either create or delete operation. 
 
 
 
@@ -28,17 +29,18 @@ Issues discovered -
 
 
 **Readers** - Michelle Lu, Kevin Ye
+
 **Recorders** - Dhruv Shekhawat, Ishaan Kolluri
 
 
 Files -
 
-*views.py/login_req()
-*views.py/logout_req()
-*views.py/signup()
+* views.py/login_req()
+* views.py/logout_req()
+* views.py/signup()
 
 
 Issues discovered -
-*Django comes with a pre-built functionality of handling cases where a user tries to sign up with an already existing username. At present, Django returns a Response of 200. We need to handle such cases explicitly and return a Response 400.
-*The Signup page allows for password visibility while typing a password. We need to fix this as it’s a potential security vulnerability.
-*When users who do not have an account try to login, we need to notify them about signing up first. This is a mistake that a lot of users make unintentionally.
+* Django comes with a pre-built functionality of handling cases where a user tries to sign up with an already existing username. At present, Django returns a Response of 200. We need to handle such cases explicitly and return a Response 400.
+* The Signup page allows for password visibility while typing a password. We need to fix this as it’s a potential security vulnerability.
+* When users who do not have an account try to login, we need to notify them about signing up first. This is a mistake that a lot of users make unintentionally.
