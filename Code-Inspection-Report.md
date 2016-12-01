@@ -9,9 +9,9 @@
 
 Files - 
 
-views.py/getstockdata_views()
+*views.py/getstockdata_views()
 
-views.py/delete_image()
+*views.py/delete_image()
 
 views.py/market_execution()
 
